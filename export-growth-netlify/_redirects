@@ -1,0 +1,19 @@
+# Earlier URLs -> current pages (301), and the Arabic "page not found" page
+/ar.html  /ar/  301!
+/services/find-distributors-and-buyers/*  /services/distributor-and-buyer-sourcing/  301!
+/services/export-strategy/*  /services/design-your-package/  301!
+/services/export-consulting/*  /services/design-your-package/  301!
+/services/international-exhibition-booths/*  /services/design-your-package/  301!
+/services/business-meetings-at-exhibitions/*  /services/design-your-package/  301!
+/services/trade-missions/*  /services/design-your-package/  301!
+/services/export-logistics/*  /services/design-your-package/  301!
+/services/export-management/*  /services/design-your-package/  301!
+/ar/services/find-distributors-and-buyers/*  /ar/services/distributor-and-buyer-sourcing/  301!
+/ar/services/export-strategy/*  /ar/services/design-your-package/  301!
+/ar/services/export-consulting/*  /ar/services/design-your-package/  301!
+/ar/services/international-exhibition-booths/*  /ar/services/design-your-package/  301!
+/ar/services/business-meetings-at-exhibitions/*  /ar/services/design-your-package/  301!
+/ar/services/trade-missions/*  /ar/services/design-your-package/  301!
+/ar/services/export-logistics/*  /ar/services/design-your-package/  301!
+/ar/services/export-management/*  /ar/services/design-your-package/  301!
+/ar/*  /ar/404.html  404
